@@ -1,0 +1,73 @@
+.page-transactions { max-width: 68rem; }
+
+.order-confirmation {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    padding: clamp(1rem, 3vw, 1.6rem);
+    border: 1px solid #aacabd;
+    border-radius: 1rem;
+    background: #eaf5ee;
+}
+.order-confirmation-icon {
+    display: grid;
+    flex: 0 0 2.3rem;
+    place-items: center;
+    height: 2.3rem;
+    border-radius: 50%;
+    background: var(--teal);
+    color: white;
+    font-weight: 750;
+}
+.order-confirmation p { margin-top: .45rem; }
+.order-confirmation strong { color: var(--teal); }
+.page-transactions > .market-form { margin-top: 1rem; }
+.page-transactions > #toggleFormulaireAjout { background: var(--accent); color: var(--ink); }
+.page-transactions > #toggleFormulaireAjout:hover { background: #ffd46a; }
+
+.transaction-summary {
+    display: grid;
+    justify-items: start;
+    gap: .45rem;
+    padding: clamp(1.25rem, 4vw, 2.25rem);
+    border-radius: 1rem;
+    background: var(--ink);
+    color: white;
+}
+.transaction-summary strong {
+    color: var(--accent);
+    font-size: clamp(2rem, 6vw, 3.4rem);
+    line-height: 1.15;
+}
+.transaction-summary strong, .transaction-card .owned-listing-price { font-variant-numeric: tabular-nums; }
+.transaction-summary p { color: #dce4e6; }
+
+.transaction-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 25rem), 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+.transaction-grid > .empty-state { grid-column: 1 / -1; }
+.transaction-card.owned-listing {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    margin-top: 0;
+}
+.transaction-card .owned-listing-photo img { height: 10rem; }
+.transaction-card .owned-listing-body { display: flex; flex-direction: column; gap: .65rem; }
+.transaction-card .owned-listing-facts { margin-top: 0; }
+.transaction-card .listing-actions { margin-top: auto; padding-top: .5rem; }
+.transaction-card .listing-actions form:first-child button { background: var(--teal); border-color: var(--teal); color: white; }
+.transaction-card .listing-actions form:first-child button:hover { background: var(--ink); }
+.transaction-link { margin-top: auto; }
+.transaction-label {
+    align-self: flex-start;
+    padding: .15rem .6rem;
+    border-radius: 1rem;
+    background: #e4f1eb;
+    color: var(--teal);
+    font-size: .85rem;
+    font-weight: 650;
+}

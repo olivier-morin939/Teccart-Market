@@ -1,0 +1,57 @@
+.site-main.public-page { max-width: 75rem; padding-block: clamp(1.5rem, 4vw, 3.5rem); }
+.public-hero, .public-story, .public-auth {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1rem, 3vw, 2rem);
+}
+.public-hero { padding: clamp(1.5rem, 5vw, 4rem); border-radius: 1rem; background: #f6d473; }
+.public-about .public-hero, .public-register .public-auth-aside { background: #dfeee4; }
+.public-contact .public-hero { background: #f9e3d9; }
+.public-hero h1, .public-auth-form h1 { margin-bottom: 1rem; }
+.public-hero p, .public-story p, .public-cta p { max-width: 58ch; margin-top: .65rem; }
+.public-hero .public-kicker { margin: 0 0 .75rem; font-weight: 700; }
+.public-art { display: block; width: 100%; max-height: 22rem; object-fit: contain; }
+.public-section { margin-top: clamp(2rem, 5vw, 4rem); }
+.public-section > p { margin-top: .5rem; color: var(--muted); }
+.public-actions, .public-grid { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1rem; }
+.public-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+.public-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.public-tile { min-width: 0; padding: 1.15rem; border: 1px solid var(--line); border-radius: .85rem; background: white; box-shadow: 0 .2rem .6rem #1230470a; }
+.public-tile h3 { margin: .65rem 0 .35rem; font-size: 1.15rem; }
+.public-tile p, .public-tile small { color: var(--muted); }
+.public-icon { width: 2.7rem; height: 2.7rem; padding: .5rem; border-radius: .65rem; background: #fff3cf; }
+.public-product > img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; margin-bottom: .75rem; border-radius: .5rem; background: #edf3ef; }
+.public-product strong { display: block; margin-top: .6rem; color: var(--teal); font-size: 1.4rem; }
+.public-steps span { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--accent); font-weight: 700; }
+.public-cta { padding: clamp(1.25rem, 4vw, 2.5rem); border-radius: .85rem; background: #e2ebf3; }
+.public-cta .public-button { margin-top: 1rem; }
+.public-page .public-button { display: inline-block; padding: .65rem 1rem; border: 1px solid var(--ink); border-radius: .55rem; background: var(--ink); color: white; text-decoration: none; }
+.public-page .public-button--light { background: white; color: var(--ink); }
+.public-faq details { border-bottom: 1px solid var(--line); padding: .9rem 0; }
+.public-faq summary { cursor: pointer; font-weight: 650; }
+.public-faq details p { padding: .65rem 0 0 1.2rem; color: var(--muted); }
+.public-auth { gap: 0; align-items: stretch; max-width: 64rem; margin-inline: auto; border: 1px solid var(--line); border-radius: 1rem; background: white; }
+.public-auth-aside, .public-auth-form { min-width: 0; padding: clamp(1.25rem, 4vw, 3rem); }
+.public-auth-aside { background: #f6d473; border-radius: 1rem 0 0 1rem; }
+.public-auth-aside p { margin-top: .7rem; }
+.public-auth-aside .public-art { margin-top: 1rem; }
+.public-auth-aside ul { margin-top: 1rem; display: grid; gap: .65rem; }
+.public-auth-aside li { display: flex; align-items: center; gap: .65rem; }
+.public-auth-aside li img { width: 1.4rem; height: 1.4rem; flex: none; }
+.public-auth-form .market-form { margin-block: 1rem; border: 0; padding: 0; }
+.public-auth-form label img { display: inline-block; width: 1.15rem; height: 1.15rem; margin-right: .35rem; vertical-align: -.2rem; }
+.public-auth-form input { transition: border-color .16s; }
+.public-auth-form input:focus { border-color: var(--teal); }
+@media (prefers-reduced-motion: no-preference) {
+    .public-tile, .public-page .public-button { transition: transform .16s ease, box-shadow .16s ease; }
+    .public-tile:hover, .public-page .public-button:hover { transform: translateY(-2px); box-shadow: 0 .35rem .9rem #12304718; }
+}
+@media (max-width: 48rem) {
+    .public-hero, .public-story, .public-auth { grid-template-columns: minmax(0, 1fr); }
+    .public-grid--three { grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); }
+    .public-art { max-height: 13rem; }
+    .public-auth-form { grid-row: 1; }
+    .public-auth-aside { border-radius: 0 0 1rem 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { .public-auth-form input { transition: none; } }

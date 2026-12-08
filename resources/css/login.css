@@ -1,0 +1,3 @@
+.page-login { max-width: 30rem; }
+.page-login .market-form { border-top: .35rem solid var(--accent); }
+.page-login > p { margin-top: 1.25rem; text-align: center; color: var(--muted); }

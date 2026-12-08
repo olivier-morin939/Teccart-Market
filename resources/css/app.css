@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+@import './layout.css';
+@import './public-pages.css';
+@import './admin.css';
+@import './home.css';
+@import './about.css';
+@import './contact.css';
+@import './dashboard.css';
+@import './login.css';
+@import './register.css';
+@import './list-articles.css';
+@import './show-listing.css';
+@import './conversations.css';
+@import './my-listings.css';
+@import './transactions.css';
+@import './edit-article.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}

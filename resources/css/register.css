@@ -1,0 +1,8 @@
+.page-register { max-width: 43rem; }
+.page-register .market-form { border-top: .35rem solid var(--teal); }
+.page-register > p { margin-top: 1.25rem; text-align: center; color: var(--muted); }
+
+@media (min-width: 40rem) {
+    .page-register .market-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .page-register .field-email, .page-register button { grid-column: 1 / -1; }
+}

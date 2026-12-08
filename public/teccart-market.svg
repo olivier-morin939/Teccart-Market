@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Teccart Market</title>
+  <g stroke="#123047" stroke-width="2.5" stroke-linejoin="round">
+    <path fill="#f3c34e" d="M18 27V17a14 14 0 0 1 28 0v10h-7V17a7 7 0 0 0-14 0v10z"/>
+    <path fill="#f3c34e" d="M6 18q14 0 26 8 12-8 26-8l3 33q-15 1-29 10Q18 52 3 51z"/>
+    <path fill="#fff2c6" d="M32 26q12-8 26-8l3 33q-15 1-29 10z"/>
+  </g>
+  <path fill="#123047" d="M11 27q9 1 17 6v5q-3-2-6-3v14l-5-2V33l-6-1z"/>
+  <path fill="none" stroke="#123047" stroke-width="2.8" stroke-linecap="round"
+        d="M38 35q6-3 13-5m-13 12q6-3 13-5"/>
+</svg>

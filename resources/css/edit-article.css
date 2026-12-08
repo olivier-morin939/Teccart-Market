@@ -1,0 +1,7 @@
+.page-edit-article { max-width: 50rem; }
+.page-edit-article .market-form { border-top: .35rem solid var(--teal); }
+
+@media (min-width: 40rem) {
+    .page-edit-article .market-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .page-edit-article :is(.field-sellReason, .field-description, .field-buyed_at) { grid-column: 1 / -1; }
+}

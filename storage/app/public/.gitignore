@@ -1,0 +1,14 @@
+*
+!.gitignore
+!/listings/
+/listings/*
+!/listings/default-listing.png
+!/listings/dell-pc.png
+!/listings/calculatrice-TI84.png
+!/listings/php-laravel.png
+!/listings/casque-jbl.png
+!/listings/logitech-mouse.png
+!/listings/monitor-24.png
+!/icons/
+/icons/*
+!/icons/*.svg

@@ -1,0 +1,33 @@
+.page-contact .page-banner { background: #f9e3d9; border-color: #dcbeb0; }
+.page-contact .banner-art {
+    width: 10em; height: 6.6em; overflow: hidden;
+    border: .18em solid var(--ink); border-radius: .5em;
+    background: #fff7e9; transform: rotate(9deg); box-shadow: .4em .4em #da987e;
+}
+.page-contact .banner-art::before {
+    width: 8em; height: 8em; left: .85em; top: -5.25em;
+    transform: rotate(45deg); border: .18em solid var(--ink); background: #f6ccae;
+}
+
+.contact-content {
+    display: grid;
+    align-items: start;
+    gap: clamp(1.75rem, 5vw, 4rem);
+    margin-top: clamp(2rem, 5vw, 4rem);
+}
+.contact-desk {
+    padding: clamp(1.25rem, 3vw, 2rem);
+    border: 1px solid var(--line);
+    border-radius: .8rem;
+    background: white;
+}
+.contact-desk > p { margin-top: .6rem; color: var(--muted); }
+.contact-desk dt { margin-top: 1rem; font-weight: 700; }
+.contact-questions h2 { margin-bottom: 1rem; }
+.contact-questions details { border-bottom: 1px solid var(--line); }
+.contact-questions summary { padding-block: 1rem; font-weight: 650; cursor: pointer; }
+.contact-questions summary::marker { color: var(--teal); }
+.contact-questions details p { padding-bottom: 1rem; color: var(--muted); }
+@media (min-width: 48rem) {
+    .contact-content { grid-template-columns: 1fr 1.25fr; }
+}

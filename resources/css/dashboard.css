@@ -1,0 +1,96 @@
+.page-dashboard { max-width: 67rem; }
+.page-dashboard > .notice { margin-bottom: 1rem; }
+
+.dashboard-layout {
+    display: grid;
+    gap: 1rem;
+    align-items: start;
+}
+
+.profile-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-width: 0;
+    padding: clamp(1.4rem, 3vw, 2.15rem);
+    border-radius: 1rem;
+    background: var(--ink);
+    color: white;
+}
+
+.profile-card::before {
+    position: absolute;
+    z-index: -1;
+    content: "";
+    inset: 0 0 auto auto;
+    width: 7rem;
+    height: 5rem;
+    background: repeating-linear-gradient(135deg, transparent 0 10px, #325469 10px 13px);
+    clip-path: polygon(0 0, 100% 0, 100% 100%);
+}
+
+.profile-initials {
+    display: inline-grid;
+    place-items: center;
+    min-width: 3.5rem;
+    height: 3.5rem;
+    padding-inline: .4rem;
+    margin-bottom: 1.15rem;
+    border-radius: .9rem;
+    background: var(--accent);
+    color: var(--ink);
+    font-size: 1.45rem;
+    font-weight: 750;
+    text-transform: uppercase;
+}
+
+.profile-role { margin-top: .4rem; color: #d0e3e4; }
+.profile-card dl { margin-top: 1.4rem; padding-top: 1.1rem; border-top: 1px solid #536b79; }
+.profile-card dt { color: #cbd9de; font-size: .875rem; }
+.profile-card dd { margin: .12rem 0 0; font-weight: 600; }
+.profile-card dd + dt { margin-top: .85rem; }
+
+.dashboard-panel {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .85rem 1.25rem;
+    min-width: 0;
+    padding: clamp(1.15rem, 2.5vw, 1.75rem);
+    border: 1px solid var(--line);
+    border-radius: .9rem;
+    background: white;
+}
+
+.dashboard-panel h2 { flex: 1 1 12rem; font-size: clamp(1.2rem, 2.5vw, 1.5rem); }
+.dashboard-panel form { flex: 1 0 100%; min-width: 0; }
+.dashboard-panel fieldset { min-inline-size: 0; }
+.dashboard-panel form:not([hidden]), .dashboard-panel fieldset:not(:disabled) { display: grid; gap: 1rem; }
+.dashboard-panel #formUpdateFields:has(fieldset:disabled), .dashboard-panel [hidden] { display: none; }
+.dashboard-panel form:not([hidden]) { border-top: 1px solid var(--line); padding-top: 1.25rem; }
+.dashboard-panel .form-actions { border: 0; padding-top: .25rem; }
+.dashboard-panel button { max-width: 100%; }
+.dashboard-panel .form-actions button[type="button"] { color: var(--ink); background: white; }
+.dashboard-panel .form-actions button[type="button"]:hover { background: var(--paper); }
+
+.dashboard-danger { border-color: #dcc3c7; background: #fffbfb; }
+.dashboard-danger > button, .dashboard-danger button[type="submit"] {
+    background: var(--danger-surface);
+    color: var(--danger-text);
+    border-color: var(--danger-border);
+}
+.dashboard-danger > button:hover, .dashboard-danger button[type="submit"]:hover { background: var(--danger-hover); }
+
+@media (min-width: 42rem) {
+    .dashboard-panel fieldset { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .dashboard-panel .field-email { grid-column: 1 / -1; }
+}
+
+@media (min-width: 58rem) {
+    .dashboard-layout { grid-template-columns: minmax(16rem, 1fr) minmax(0, 2fr); }
+    .profile-card { grid-row: 1 / span 3; }
+}
+
+@media (max-width: 32rem) {
+    .dashboard-panel > button, .dashboard-panel .form-actions button { width: 100%; }
+}
